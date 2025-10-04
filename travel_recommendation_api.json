@@ -6,12 +6,12 @@
         "cities": [
           {
             "name": "Sydney, Australia",
-            "imageUrl": "enter_your_image_for_sydney.jpg",
+            "imageUrl": "https://media.istockphoto.com/id/504539120/photo/sydney-waterfront-at-night.jpg?s=612x612&w=0&k=20&c=sGo2c5ZNOeU43KLGc5DV8Qlsnqa1VJxLu0YwuQf7mGs=",
             "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge."
           },
           {
             "name": "Melbourne, Australia",
-            "imageUrl": "enter_your_image_for_melbourne.jpg",
+            "imageUrl": "https://t3.ftcdn.net/jpg/01/58/36/84/240_F_158368495_LRJ8KLEoeFiaG8FssQE7RPbXK2j4Ylxk.jpg",
             "description": "A cultural hub famous for its art, food, and diverse neighborhoods."
           }
         ]
@@ -22,12 +22,12 @@
         "cities": [
           {
             "name": "Tokyo, Japan",
-            "imageUrl": "enter_your_image_for_tokyo.jpg",
+            "imageUrl": "https://t4.ftcdn.net/jpg/02/51/12/11/240_F_251121174_5xQyUCqSrkswyLHbM9Ne8DQ8Qb0o1HGw.jpg",
             "description": "A bustling metropolis blending tradition and modernity, famous for its cherry blossoms and rich culture."
           },
           {
             "name": "Kyoto, Japan",
-            "imageUrl": "enter_your_image_for_kyoto.jpg",
+            "imageUrl": "https://as1.ftcdn.net/v2/jpg/03/08/47/16/1000_F_308471636_0mGYhLzK75UoIIxG5JOT5XgeQXKhhPPX.jpg",
             "description": "Known for its historic temples, gardens, and traditional tea houses."
           }
         ]
@@ -38,12 +38,12 @@
         "cities": [
           {
             "name": "Rio de Janeiro, Brazil",
-            "imageUrl": "enter_your_image_for_rio.jpg",
+            "imageUrl": "https://as2.ftcdn.net/v2/jpg/01/09/60/11/1000_F_109601187_QVo9iJLPJc3HqZOcgJBk4daB86hgdbdu.jpg",
             "description": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks."
           },
           {
             "name": "São Paulo, Brazil",
-            "imageUrl": "enter_your_image_for_sao-paulo.jpg",
+            "imageUrl": "https://t3.ftcdn.net/jpg/01/24/15/06/240_F_124150627_OEbMpvnk0zk2zhfJ2YR2FNFnm2o2g3nu.jpg",
             "description": "The financial hub with diverse culture, arts, and a vibrant nightlife."
           }
         ]
@@ -53,13 +53,13 @@
       {
         "id": 1,
         "name": "Angkor Wat, Cambodia",
-        "imageUrl": "enter_your_image_for_angkor-wat.jpg",
+        "imageUrl": "https://as1.ftcdn.net/v2/jpg/01/24/23/74/1000_F_124237408_nK08MoSggkSZC03rmHKlWIjgy0wK2RBg.jpg",
         "description": "A UNESCO World Heritage site and the largest religious monument in the world."
       },
       {
         "id": 2,
         "name": "Taj Mahal, India",
-        "imageUrl": "enter_your_image_for_taj-mahal.jpg",
+        "imageUrl": "https://t3.ftcdn.net/jpg/01/04/28/48/240_F_104284800_jM7PNqAcJnMp0x3hXz31mojLIGc4v37V.jpg",
         "description": "An iconic symbol of love and a masterpiece of Mughal architecture."
       }
     ],
@@ -67,13 +67,13 @@
       {
         "id": 1,
         "name": "Bora Bora, French Polynesia",
-        "imageUrl": "enter_your_image_for_bora-bora.jpg",
+        "imageUrl": "https://as1.ftcdn.net/v2/jpg/02/73/55/68/1000_F_273556847_ZlT6P0o1o3NFHc82hEP9eBXbLBLni0t7.jpg",
         "description": "An island known for its stunning turquoise waters and luxurious overwater bungalows."
       },
       {
         "id": 2,
         "name": "Copacabana Beach, Brazil",
-        "imageUrl": "enter_your_image_for_copacabana.jpg",
+        "imageUrl": "https://t3.ftcdn.net/jpg/01/35/22/72/240_F_135227285_mqopuYlC7tEdBFNKs4YOru4qHRyPfaMH.jpg",
         "description": "A famous beach in Rio de Janeiro, Brazil, with a vibrant atmosphere and scenic views."
       }
     ]

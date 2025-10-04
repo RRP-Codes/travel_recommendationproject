@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- fonts for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="home">
+
+    <!-- Navigation Bar -->
+
+    <nav class="navbar">
+
+        <!-- Left Logo -->
+
+        <div class="nav-left">
+            <div class="logo">
+                <img src="images/travel-traveling-logo-tour-and-travel-logo-design-vector.jpg" alt="TravelBloom Logo">
+                <span>TravelBloom</span>
+            </div>
+        </div>
+
+        <!-- Centered Links -->
+
+        <div class="nav-center">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Right Search Bar -->
+
+        <div class="nav-right">
+            <div class="search-container">
+                <input type="text" id="searchinput" placeholder="Search for your dream destination...">
+
+                <button id="searchbtn"><i class="fa fa-magnifying-glass"></i>Search</button>
+                <button id="clearbtn"><i class="fa fa-xmark"></i>Clear</button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Hero Section with Background Image -->
+
+    <header class="hero">
+        <div class="hero-text">
+
+            <h1>Discover <br> Your Next Adventure <br> With TravelBloom</h1>
+            <p>Personalized travel recommendations to make your trips unforgettable!</p>
+            <a href="booking.html" class="btn"><i class="fa fa-plane"></i>Book Now</a>
+        </div>
+
+        <!-- Social media icons -->
+
+        <div class="social-icons">
+            <a href="#" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+
+    </header>
+
+    <section class="travel-cards">
+
+        <div class="cards-container" id="cards-container">
+            <!-- Cards will be dynamically added here via JS -->
+        </div>
+
+    </section>
+
+    <script src="travel_recommendation.js"></script>
+
+</body>
+
+</html>

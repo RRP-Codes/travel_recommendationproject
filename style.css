@@ -1,0 +1,531 @@
+/* ------------------- Reset ------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    font-family: Arial, sans-serif;
+    height: 100%;
+}
+
+/* ------------------- Navbar ------------------- */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: linear-gradient(to right, #000000, #526b3e);
+    color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    left: 0;
+}
+
+/* Left: Logo */
+.nav-left {
+    display: flex;
+    align-items: center;
+}
+
+.nav-left .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-left .logo img {
+    width: 50px;
+    height: 50px;
+}
+
+/* Center: Navigation Links */
+.nav-center {
+    flex: 1;
+    /* pushes links into center area */
+    display: flex;
+    justify-content: center;
+    /* center horizontally */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Highlight active page */
+.nav-links a.active {
+    color: #08533d;
+    text-decoration: underline;
+}
+
+/* Right: Search Bar */
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    border: 1px solid #132213;
+    border-radius: 5px;
+    overflow: hidden;
+    gap: 5px;
+}
+
+.search-container input {
+    border: none;
+    outline: none;
+    width: 250px;
+    padding: 8px 12px;
+    box-sizing: border-box;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+}
+
+.search-container button {
+    padding: 8px 14px;
+    border: none;
+    background-color: #007bff6e;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.search-container button:hover {
+    background-color: #0056b3;
+}
+
+.search-container button#clearbtn {
+    background-color: #6c757d;
+}
+
+.search-container button#clearbtn:hover {
+    background-color: #5a6268;
+}
+
+/* ------------------- Hero Section ------------------- */
+.hero {
+    background-image: url('https://www.businessdestinations.com/wp-content/uploads/2014/08/Brazil.jpg');
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 80px;
+    text-align: left;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    color: white;
+    font-size: 60px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.btn {
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: #0a3d25;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #0a553270;
+}
+
+/* ------------------- About Section ------------------- */
+/* ------------------- About Section (Styled like Home Hero) ------------------- */
+.about {
+    max-width: 800px;
+    margin: 150px 20px 20px 20px;
+    /* top margin avoids navbar */
+    padding: 20px;
+    text-align: left;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: white;
+    /* match hero text color */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+    /* subtle shadow like hero */
+}
+
+.about h2 {
+    font-size: 60px;
+    /* similar to hero h1 */
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 24px;
+    /* similar to hero paragraph */
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+
+/* ------------------- Contact Section ------------------- */
+.contact {
+    padding: 50px 20px;
+    text-align: center;
+    font-family: 'Google Sans', sans-serif;
+    /* Custom font for Contact */
+}
+
+.contact h2 {
+    font-size: 150px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.contact form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+}
+
+.contact button {
+    padding: 15px;
+    font-size: 18px;
+    background-color: #6fb4d4;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #236d4a;
+}
+
+/* ------------------- Cards & Filters ------------------- */
+.card {
+    width: 300px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: white;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h4 {
+    font-size: 20px;
+    color: #06220a85;
+    margin: 10px 0;
+}
+
+.card p {
+    font-size: 16px;
+    padding: 0 10px 10px 10px;
+    color: #333;
+}
+
+.filter-menu {
+    text-align: center;
+    margin: 50px 0 20px 0;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    margin: 0 10px;
+    font-size: 16px;
+    background-color: #05361656;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.filter-btn:hover {
+    background-color: #072c0f4f;
+}
+
+/* ------------------- Body Background ------------------- */
+body {
+    background: url('https://www.businessdestinations.com/wp-content/uploads/2014/08/Brazil.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+    color: #333;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Prevent navbar from overlapping content */
+.about,
+.contact {
+    padding-top: 120px;
+    /* adjust if your navbar height changes */
+    text-align: center;
+}
+
+/* Highlight the active nav link */
+.nav-links a.active {
+    color: #0f461860;
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    background:
+        linear-gradient(to right, rgba(9, 22, 9, 0.651), rgba(0, 0, 0, 0)),
+        /* gradient overlay */
+        url('https://www.businessdestinations.com/wp-content/uploads/2014/08/Brazil.jpg');
+    /* your background image */
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 120px;
+    /* space for hero text */
+}
+
+/* Social Media Vertical Box */
+.social-icons {
+    position: absolute;
+    /* absolute inside hero */
+    left: 20px;
+    /* distance from left edge */
+    top: 50%;
+    /* vertically centered */
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    /* vertical stack */
+    gap: 15px;
+    /* space between icons */
+    z-index: 10;
+    /* make sure it’s above background */
+}
+
+.social-icons a {
+    display: inline-block;
+    /* make images inline-block */
+}
+
+.social-icons a img {
+    width: 50px;
+    height: 50px;
+    display: block;
+    /* ensures no extra spacing */
+    transition: transform 0.3s;
+}
+
+.social-icons a img:hover {
+    transform: scale(1.2);
+    /* subtle hover effect */
+}
+
+/* Hero Text */
+.hero-text {
+    max-width: 500px;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+    margin-left: 60px;
+    /* make space from social icons */
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 24px;
+}
+
+
+/* ------------------- Team Section ------------------- */
+
+.team-sidebar {
+    position: fixed; /* float independently */
+    top: 150px;      /* distance from top of page */
+    right: 30px;     /* distance from right edge */
+    width: auto;     /* adjust automatically based on content */
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    z-index: 10;
+}
+
+.team-container {
+    display: flex;
+    flex-direction: row; /* horizontal row */
+    gap: 20px;           /* space between team members */
+    justify-content: center;
+    flex-wrap: nowrap;    /* no wrapping */
+}
+
+.team-member {
+    min-width: 150px;
+    max-width: 180px;
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.team-member img {
+    width: 50%;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.team-member h3 {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.team-member p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* Responsive: stack vertically on small screens */
+@media (max-width: 900px) {
+    .team-sidebar {
+        position: relative;
+        top: auto;
+        right: auto;
+        width: 100%;
+        margin: 20px auto;
+    }
+
+    .team-container {
+        flex-direction: row; /* keep horizontal */
+        flex-wrap: wrap;     /* wrap if needed */
+        justify-content: center;
+    }
+
+    .team-member {
+        width: 50px;
+        margin-bottom: 10px;
+    }
+}
+
+.travel-cards {
+    position: fixed;       /* float independently */
+    top: 150px;            /* distance from top */
+    right: 30px;           /* distance from right */
+    width: auto;           /* adjust based on content */
+    max-width: 80%;        /* optional limit */
+    padding: 20px;
+    background: rgba(0,0,0,0.5);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    z-index: 10;
+
+    overflow-x: auto;      /* horizontal scroll if many cards */
+    display: flex;         /* horizontal layout */
+    gap: 20px;             /* space between cards */
+}
+
+.cards-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: nowrap;     /* all cards in one row */
+}
+
+.card {
+    min-width: 150px;      /* small and consistent */
+    max-width: 180px;
+    flex-shrink: 0;        /* prevent shrinking */
+    text-align: center;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.9);
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h4 {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.card p {
+    font-size: 14px;
+    color: #333;
+}
+#travel-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center; /* centers cards horizontally */
+  padding: 20px;
+}
+
+.travel-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 320px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
